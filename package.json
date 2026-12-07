@@ -19,11 +19,11 @@
   "license": "MIT",
   "dependencies": {
     "@opentelemetry/api": "^1.10.0",
-    "@opentelemetry/exporter-logs-otlp-grpc": "^0.301.0",
-    "@opentelemetry/exporter-logs-otlp-http": "^0.301.0",
-    "@opentelemetry/exporter-logs-otlp-proto": "^0.301.0",
-    "@opentelemetry/otlp-exporter-base": "^0.301.0",
-    "@opentelemetry/otlp-grpc-exporter-base": "^0.301.0",
+    "@opentelemetry/exporter-logs-otlp-grpc": "^0.302.0",
+    "@opentelemetry/exporter-logs-otlp-http": "^0.302.0",
+    "@opentelemetry/exporter-logs-otlp-proto": "^0.302.0",
+    "@opentelemetry/otlp-exporter-base": "^0.302.0",
+    "@opentelemetry/otlp-grpc-exporter-base": "^0.302.0",
     "@opentelemetry/resources": "^3.1.0",
     "@opentelemetry/sdk-logs": "^3.1.0",
     "pino-abstract-transport": "^3.0.0"
