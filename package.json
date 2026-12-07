@@ -34,9 +34,9 @@
   },
   "devDependencies": {
     "@fastify/pre-commit": "^2.0.2",
-    "@opentelemetry/instrumentation-http": "^0.301.0",
-    "@opentelemetry/instrumentation-pino": "^0.71.0",
-    "@opentelemetry/sdk-node": "^0.301.0",
+    "@opentelemetry/instrumentation-http": "^0.302.0",
+    "@opentelemetry/instrumentation-pino": "^0.72.1",
+    "@opentelemetry/sdk-node": "^0.302.0",
     "@opentelemetry/sdk-trace": "^3.1.0",
     "@types/node": "^26.1.1",
     "borp": "^1.0.0",
