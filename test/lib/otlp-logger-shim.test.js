@@ -2,6 +2,7 @@
 
 const { test } = require('node:test')
 const assert = require('node:assert')
+const api = require('@opentelemetry/api')
 const {
   getOtlpLogger,
   createExporter,
@@ -119,6 +120,24 @@ test('loadContext strips trace_id, span_id, trace_flags from attributes', () => 
 
   // context should be set
   assert.ok(result.context)
+})
+
+test('loadContext defaults missing trace_flags to zero', () => {
+  const traceId = '12345678901234567890123456789012'
+  const spanId = '1234567890123456'
+  const result = loadContext({
+    body: 'test message',
+    severityNumber: 9,
+    attributes: { trace_id: traceId, span_id: spanId, foo: 'bar' }
+  })
+
+  assert.deepStrictEqual(api.trace.getSpanContext(result.context), {
+    traceId,
+    spanId,
+    traceFlags: 0,
+    isRemote: true
+  })
+  assert.deepStrictEqual(result.attributes, { foo: 'bar' })
 })
 
 test('loadContext passes through attributes without trace fields unchanged', () => {
