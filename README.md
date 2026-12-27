@@ -19,7 +19,7 @@ can be set to `http/protobuf`, `grpc`, `http` or `console` by using
 
 * env var `OTEL_EXPORTER_OTLP_PROTOCOL`
 * env var `OTEL_EXPORTER_OTLP_LOGS_PROTOCOL`
-* setting the exporterProtocol option
+* setting `logRecordProcessorOptions[].exporterOptions.protocol`
 
 Settings configured programmatically take precedence over environment variables. Per-signal environment variables take precedence over non-per-signal environment variables. This principle applies to all the configurations in this module.
 
